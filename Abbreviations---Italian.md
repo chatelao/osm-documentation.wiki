@@ -2,7 +2,6 @@
 
 |                                     Sample (long)                                     |                                 Sample (short)                                  | Types de rues | Abbrev. |   RegExp   | Test |
 | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- | ------------- | ----------- | --------------- | ------ |
-
 | Autostrada
 | Arosio
 | Case
@@ -10,7 +9,7 @@
 | Contrada
 | Circonvallazione
 | Guasti
-| Piazza | P.za | [Piazza di Santa Cecilia](https://b.tile.openstreetmap.org/18/139267/95553.png) | [P.za di S. Cecilia](https://b.tile.openstreetmap.de/18/139267/95553.png) | 
+| Piazza | P.za | [Piazza di Santa Cecilia](https://b.tile.openstreetmap.org/18/139267/95553.png) | [P.za di S. Cecilia](https://b.tile.openstreetmap.de/18/139267/95553.png) |
 | Ponte | P.te | Ponte Veccio | P.te Vecchio | https://b.tile.openstreetmap.org/19/278532/191110.png |
 | Quartiere
 | Largo
