@@ -87,7 +87,8 @@
 | [Passage de Cardinal](https://b.tile.openstreetmap.org/18/136276/92417.png)           | [Pass. de Cardinal](https://b.tile.openstreetmap.de/18/136276/92417.png)        | Passage       | Pass.       | ^Passage\M  |        |
 | -                                                                                     |                                                                                 | Plateau       | Plat        |                 |        |
 | -                                                                                     |                                                                                 | Point         | Pt          |                 |        |
-| https://d.tile.openstreetmap.de/16/34068/23102.png                                                                                     |                                                                                 | Promenade     | Prom,       |                 |        |
+| [Promenade du Gunitzet](https://b.tile.openstreetmap.org/16/34068/23102.png)                                                                            
+| [Prom. du Gunitzet](https://b.tile.openstreetmap.de/16/34068/23102.png) | Promenade     | Prom,       |                 | No       |
 | -                                                                                     |                                                                                 | Rond-point    | Rdpt        |                 |        |
 | [Route de Marly](https://b.tile.openstreetmap.org/16/34071/23106.png)                 | [Rte de Marly](https://b.tile.openstreetmap.de/16/34071/23106.png)              | Route         | Rte         | ^Route\M | Yes    |
 | [Ruelle des Tonneliers](https://b.tile.openstreetmap.org/17/66943/44271.png)          | [Rle des Tonneliers](https://b.tile.openstreetmap.de/17/66943/44271.png)        | Ruelle        | Rle         | ^Ruelle\M | Yes    |
