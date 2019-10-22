@@ -4,9 +4,7 @@
 - OSM Wiki: <https://wiki.openstreetmap.org/wiki/Name_finder:Abbreviations>
 - Mapbox Tokens: <https://github.com/mapbox/geocoder-abbreviations/tree/master/tokens>
 
-## en - Englisch
-
-### en - Streets
+# Streets
 
 | Sample long                                                  | Sample shortened                                             | Expression  | Abbrev. | Regexp           | Test |
 | ------------------------------------------------------------ | ------------------------------------------------------------ | ----------- | ------- | ---------------- | ---- |
