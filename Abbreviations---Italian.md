@@ -1,3 +1,5 @@
+Source: https://wiki.openstreetmap.org/wiki/Name_finder:Abbreviations#Italiano_-_Italian
+
 # Streets
 
 |                                     Sample (long)                                     |                                 Sample (short)                                  | Types de rues | Abbrev. |   RegExp   | Test |
