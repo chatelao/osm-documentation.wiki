@@ -14,7 +14,7 @@
 | Quartiere
 | Largo
 | Salita
-| Santa | S. | Via Santa Maria | [Via S. Maria](https://c.tile.openstreetmap.org/18/139260/95558.png)
+| Santa | S. | [Via Santa Maria](https://c.tile.openstreetmap.org/18/139260/95558.png) | [Via S. Maria](https://c.tile.openstreetmap.de/18/139260/95558.png)
 | Strada | Str.
 | Sentiero
 | Via
