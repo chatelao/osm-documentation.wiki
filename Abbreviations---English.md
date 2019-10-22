@@ -41,7 +41,7 @@
 |                                                              |                                                              | Private     | Pvt     |                  |      |
 | -                                                            |                                                              | Terrace     | Terr    |                  |      |
 | [Trafalgar Square](https://c.tile.openstreetmap.org/18/130978/87169.png) | [Trafalgar Sq.](https://c.tile.openstreetmap.de/18/130978/87169.png) | Square      | Sq.     | Square\M         |      |
-| [Main Street](https://b.tile.openstreetmap.de/17/36662/47815.png) | [Main St.](https://b.tile.openstreetmap.org/17/36662/47815.png) | Street      | St.     | Street\M         |      |
+| [Main Street](https://b.tile.openstreetmap.org/17/36662/47815.png) | [Main St.](https://b.tile.openstreetmap.de/17/36662/47815.png) | Street      | St.     | Street\M         |      |
 | -                                                            |                                                              | Subdivision | Subdiv  |                  |      |
 | -                                                            |                                                              | Thicket     | Thick   |                  |      |
 | -                                                            |                                                              | Townline    | Tline   |                  |      |
