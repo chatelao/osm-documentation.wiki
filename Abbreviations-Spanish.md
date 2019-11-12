@@ -1,4 +1,6 @@
-Source: https://wiki.openstreetmap.org/wiki/Name_finder:Abbreviations#Espa.C3.B1ol_-_Spanish
+Source:
+- https://wiki.openstreetmap.org/wiki/Name_finder:Abbreviations#Espa.C3.B1ol_-_Spanish
+- Madrid city map: https://www.esmadrid.com/sites/default/files/documentos/mapazonasturisticasmadrid.pdf
 
 # Streets
 
